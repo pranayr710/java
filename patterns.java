@@ -118,21 +118,21 @@
 //     }
 // }
 
-<<<<<<< HEAD
-public class patterns {
-    public static void main(String[] args) {
-        // Create solution object
-        Solution sol = new Solution();
-        // Define N
-        int N = 5;
-        // Call pattern function
-        sol.pattern21(N);
-    }
-}
+// <<<<<<< HEAD
+// public class patterns {
+//     public static void main(String[] args) {
+//         // Create solution object
+//         Solution sol = new Solution();
+//         // Define N
+//         int N = 5;
+//         // Call pattern function
+//         sol.pattern21(N);
+//     }
+// }
 
 
-class patterns {
-=======
+// class patterns {
+// =======
 // public class patterns {
 //     public static void main(String[] args) {
 //         // Create solution object
@@ -147,7 +147,7 @@ class patterns {
 
 
 class Solution {
->>>>>>> e9a4c4b (initialcommit)
+
     // Function to print concentric square number pattern
     public void pattern22(int n) {
         // Outer loop for rows
@@ -175,9 +175,7 @@ class Solution {
     }
 }
 
-<<<<<<< HEAD
-=======
->>>>>>> e9a4c4b (initialcommit)
+public class patterns {
     public static void main(String[] args) {
         // Create object of Solution class
         Solution sol = new Solution();
@@ -189,7 +187,3 @@ class Solution {
         sol.pattern22(N);
     }
 }
-<<<<<<< HEAD
-=======
-
->>>>>>> e9a4c4b (initialcommit)
