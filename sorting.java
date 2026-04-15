@@ -30,6 +30,9 @@ public class sorting {
         }
         System.out.println(Arrays.toString(arr));
     }
+<<<<<<< HEAD
+=======
+>>>>>>> e9a4c4b (initialcommit)
     
     public static void main(String[] args) {
         int arr[]={7,3,5,9,10,2,1};
